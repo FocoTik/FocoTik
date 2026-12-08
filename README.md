@@ -1,4 +1,4 @@
-<h1 align="center">FocoTik</h1>
+<h1 align="center">FocoTik Design Agency</h1>
 
 <p align="center">
   <b>A small studio building apps, tools and 3D websites.</b><br/>
